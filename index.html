@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIC 5.º ano – Criar e Inovar</title>
+<style>
+  :root { --azul:#4C97FF; --amarelo:#FFBF00; --laranja:#FFAB19; --verde:#0FBD8C; --roxo:#9966FF; --tinta:#1f2937; --suave:#6b7280; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--tinta); background:#f7f8fc; line-height:1.5; }
+  header { background: linear-gradient(135deg, var(--azul), var(--roxo)); color:#fff; padding:48px 20px 56px; text-align:center; }
+  header h1 { margin:0 0 8px; font-size:clamp(1.8rem, 4vw, 2.6rem); }
+  header p { margin:0 auto; max-width:640px; opacity:.92; }
+  main { max-width:980px; margin:-32px auto 40px; padding:0 16px; }
+  .card { background:#fff; border-radius:14px; box-shadow:0 4px 18px rgba(30,40,90,.08); padding:22px 24px; margin-bottom:18px; }
+  h2 { margin:0 0 12px; font-size:1.25rem; }
+  .aulas { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
+  .aula { background:#fff; border-radius:12px; box-shadow:0 2px 10px rgba(30,40,90,.07); padding:16px 18px; border-top:6px solid var(--c, var(--azul)); }
+  .aula .n { font-size:.8rem; font-weight:700; color:var(--suave); text-transform:uppercase; letter-spacing:.05em; }
+  .aula h3 { margin:2px 0 6px; font-size:1.05rem; }
+  .aula p { margin:0 0 10px; font-size:.92rem; color:#374151; }
+  a.btn { display:inline-block; margin:3px 4px 3px 0; padding:6px 11px; border-radius:8px; font-size:.85rem; font-weight:600; text-decoration:none; color:#fff; background:var(--azul); }
+  a.btn.sb3 { background:var(--laranja); color:#3b2a00; }
+  a.btn:hover { filter:brightness(.92); }
+  ul { margin:6px 0 0; padding-left:20px; }
+  footer { text-align:center; color:var(--suave); font-size:.85rem; padding:0 16px 32px; }
+  code { background:#eef2ff; padding:1px 5px; border-radius:4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>TIC 5.º ano – Criar e Inovar</h1>
+  <p>Oito aulas de algoritmos e programação com Scratch, alinhadas com as Aprendizagens Essenciais de TIC do 5.º ano.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Começar</h2>
+    <a class="btn" href="Fichas/00_Planificacao_8_aulas.docx">Planificação das 8 aulas</a>
+    <a class="btn" href="Fichas/Guia_Professor_Solucoes.docx" style="background:var(--roxo)">Guia do professor com soluções</a>
+    <ul>
+      <li>As fichas estão em Word (<code>.docx</code>), para poder editar e imprimir.</li>
+      <li>Os projetos Scratch (<code>.sb3</code>) abrem-se em <a href="https://scratch.mit.edu/projects/editor/">scratch.mit.edu</a> ou no Scratch offline: <strong>Ficheiro → Carregar do teu computador</strong>.</li>
+    </ul>
+  </section>
+
+  <div class="aulas">
+    <article class="aula" style="--c:var(--amarelo)">
+      <div class="n">Aula 1</div><h3>O que é um algoritmo?</h3>
+      <p>Atividades sem computador: "Programa o professor" e o robô humano na grelha.</p>
+      <a class="btn" href="Fichas/Aula1_Algoritmos.docx">Ficha 1</a>
+    </article>
+    <article class="aula" style="--c:var(--azul)">
+      <div class="n">Aula 2</div><h3>Conhecer o Scratch</h3>
+      <p>A janela do Scratch, as cores dos blocos, o primeiro programa e a ficha de caracterização da ferramenta.</p>
+      <a class="btn" href="Fichas/Aula2_Conhecer_Scratch.docx">Ficha 2</a>
+    </article>
+    <article class="aula" style="--c:var(--verde)">
+      <div class="n">Aula 3</div><h3>Repetir</h3>
+      <p>Desenhar quadrados, triângulos e uma flor com a caneta e o bloco "repete".</p>
+      <a class="btn" href="Fichas/Aula3_Repetir.docx">Ficha 3</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula3_Repetir/Aula3_exemplo_quadrado_triangulo.sb3">Quadrado e triângulo</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula3_Repetir/Aula3_exemplo_flor.sb3">Flor</a>
+    </article>
+    <article class="aula" style="--c:#e03131">
+      <div class="n">Aula 4</div><h3>Prever e corrigir</h3>
+      <p>Prever o resultado de programas e encontrar o erro em 5 projetos.</p>
+      <a class="btn" href="Fichas/Aula4_Prever_e_Corrigir.docx">Ficha 4</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug1_quadrado.sb3">Bug 1</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug2_triangulo.sb3">Bug 2</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug3_setas.sb3">Bug 3</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug4_conversa.sb3">Bug 4</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug5_danca.sb3">Bug 5</a>
+    </article>
+    <article class="aula" style="--c:var(--laranja)">
+      <div class="n">Aula 5</div><h3>O labirinto</h3>
+      <p>Mover o Robi com as setas e usar "se… então" para não tocar nas paredes.</p>
+      <a class="btn" href="Fichas/Aula5_Labirinto.docx">Ficha 5</a>
+      <a class="btn sb3" href="Projetos_Scratch/Aula5_Labirinto/Aula5_labirinto_INICIO.sb3">Projeto inicial</a>
+    </article>
+    <article class="aula" style="--c:var(--roxo)">
+      <div class="n">Aula 6</div><h3>Planear o projeto</h3>
+      <p>Brainstorming num mural Padlet, guião e storyboard do projeto final.</p>
+      <a class="btn" href="Fichas/Aula6_Planear_Projeto.docx">Ficha 6</a>
+    </article>
+    <article class="aula" style="--c:#0b7285">
+      <div class="n">Aulas 7 e 8</div><h3>Criar, apresentar e avaliar</h3>
+      <p>Projeto final no Scratch, apresentação, autoavaliação e grelha de avaliação.</p>
+      <a class="btn" href="Fichas/Aula7_8_Projeto_e_Avaliacao.docx">Ficha 7–8</a>
+    </article>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Soluções para o professor</h2>
+    <a class="btn sb3" href="Projetos_Scratch/Solucoes_Professor/Bug1_quadrado_SOLUCAO.sb3">Bug 1</a>
+    <a class="btn sb3" href="Projetos_Scratch/Solucoes_Professor/Bug2_triangulo_SOLUCAO.sb3">Bug 2</a>
+    <a class="btn sb3" href="Projetos_Scratch/Solucoes_Professor/Bug3_setas_SOLUCAO.sb3">Bug 3</a>
+    <a class="btn sb3" href="Projetos_Scratch/Solucoes_Professor/Bug4_conversa_SOLUCAO.sb3">Bug 4</a>
+    <a class="btn sb3" href="Projetos_Scratch/Solucoes_Professor/Bug5_danca_SOLUCAO.sb3">Bug 5</a>
+    <a class="btn sb3" href="Projetos_Scratch/Solucoes_Professor/Aula5_labirinto_SOLUCAO.sb3">Labirinto</a>
+  </section>
+</main>
+<footer>Materiais de TIC – 5.º ano · Domínio Criar e Inovar</footer>
+</body>
+</html>

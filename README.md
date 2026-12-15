@@ -6,12 +6,11 @@ Materiais para 8 aulas de algoritmos e programação com Scratch, alinhados com 
 
 ## Conteúdo
 
-- `Fichas/`: planificação, fichas das aulas 1 a 8 e guia do professor com soluções (Word).
+- `Fichas/`: planificação e fichas das aulas 1 a 8, em PDF (para imprimir) e em Word (para editar).
 - `Projetos_Scratch/`: projetos `.sb3`
   - `Aula3_Repetir/`: exemplos (quadrado, triângulo, flor)
   - `Aula4_Caca_ao_Bug/`: 5 projetos com erros para os alunos corrigirem
   - `Aula5_Labirinto/`: projeto inicial do labirinto
-  - `Solucoes_Professor/`: versões corrigidas
 
 | Aula | Tema |
 |---|---|

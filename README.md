@@ -19,5 +19,5 @@ Cada aula tem uma **Missão** (lista de tarefas guardada no browser) e, na maior
 | `css/estilo.css` | Aspeto do site |
 | `js/script.js` | Missões, desafios, fichas com gravação automática e progresso |
 | `img/robi.svg` | O Robi, a personagem das aulas |
-| `Fichas/` | Fichas das aulas 1 a 8, em PDF |
+| `Fichas/` | Fichas das aulas 2 a 8, em PDF (a da Aula 1 só em papel) |
 | `Projetos_Scratch/` | Projetos `.sb3` (exemplos, bugs para corrigir e labirinto) |

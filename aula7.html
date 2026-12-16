@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 7 · Projeto: criar — Scratch 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/robi.svg">
+</head>
+<body class="aula-7">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-icone"><img src="img/robi.svg" alt=""></span> Scratch 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="🛠️">
+    <span class="numero">AULA 7 DE 8 · PROJETO (PARTE 2)</span>
+    <h1>Criar o projeto</h1>
+    <p>Mãos à obra! Com o teu guião ao lado, vais construir o projeto no Scratch. Esta página é a tua <b>caixa de ferramentas</b>: procura o truque de que precisas.</p>
+    <div class="tempo"><span>⏱️ 50 minutos</span><span>🏆 Projeto final</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais…</h2>
+    <ul>
+      <li>Escolher ou desenhar os atores e os cenários.</li>
+      <li>Programar diálogos, animações e sons.</li>
+      <li>Testar o projeto muitas vezes enquanto o constróis.</li>
+      <li>Guardar o trabalho com frequência.</li>
+    </ul>
+  </div>
+
+  <div class="atencao">
+    <strong>Guarda de 10 em 10 minutos!</strong>
+    Ícone de folha 📄 → <span class="btn-scr">Descarregar para o seu computador</span>, com o nome <b>Projeto - O teu nome</b>. Se o computador desligar, não perdes tudo. 😉
+  </div>
+
+  <h2>🧰 A caixa de ferramentas</h2>
+
+  <h3>🎭 Escolher atores</h3>
+  <ol class="passos">
+    <li><p>No canto de baixo, à direita, passa o rato pelo botão azul com a cara de gato e clica em <span class="btn-scr">Escolher um Actor</span>.</p></li>
+    <li><p>Escolhe um ator da biblioteca. Para <b>desenhares o teu</b>, escolhe antes o pincel <span class="btn-scr">Pintar</span>.</p></li>
+    <li><p>Para apagar um ator de que não precisas, clica no <b>caixote do lixo</b> 🗑️ que aparece em cima dele.</p></li>
+  </ol>
+
+  <h3>🏞️ Escolher o cenário</h3>
+  <ol class="passos">
+    <li><p>À direita, por baixo do palco, clica em <span class="btn-scr">Escolher um Cenário</span>.</p></li>
+    <li><p>Escolhe um cenário. Se a tua história tiver várias cenas, escolhe vários cenários.</p></li>
+  </ol>
+
+  <h3>💬 Uma conversa entre 2 atores</h3>
+  <p>O truque é pôr um ator a <b>esperar</b> enquanto o outro fala. Cada ator tem o seu programa:</p>
+  <div class="descarregar" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+    <div>
+      <p style="margin:0"><b>Ator 1 (o Robi)</b></p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+        <span class="bl apa">diz <i>Olá! Como te chamas?</i> durante <i>2</i> s</span>
+        <span class="bl ctl">espera <i>2</i> s</span>
+        <span class="bl apa">diz <i>Vamos limpar a praia?</i> durante <i>2</i> s</span>
+      </div>
+    </div>
+    <div>
+      <p style="margin:0"><b>Ator 2 (a tartaruga)</b></p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+        <span class="bl ctl">espera <i>2</i> s</span>
+        <span class="bl apa">diz <i>Sou a Tina!</i> durante <i>2</i> s</span>
+        <span class="bl ctl">espera <i>2</i> s</span>
+        <span class="bl apa">diz <i>Sim, vamos!</i> durante <i>2</i> s</span>
+      </div>
+    </div>
+  </div>
+
+  <h3>🕺 Animar um ator</h3>
+  <p>Muitos atores têm vários <b>trajes</b> (vê no separador <b>Trajes</b>). Trocar de traje depressa parece que o ator se mexe:</p>
+  <div class="script">
+    <div class="c">
+      <span class="bl ctl">repete <i>10</i> vezes</span>
+      <div class="dentro">
+        <span class="bl apa">passa para o teu próximo traje</span>
+        <span class="bl ctl">espera <i>0.2</i> s</span>
+      </div>
+      <div class="fim"></div>
+    </div>
+  </div>
+  <p>Para o ator <b>andar pelo palco</b>, junta <span class="bl mov">anda <i>10</i> passos</span> dentro do repete.</p>
+
+  <h3>🎞️ Mudar de cena</h3>
+  <p>Para passar para a cena seguinte, muda o cenário:</p>
+  <div class="script">
+    <span class="bl apa">muda o cenário para <i class="menu-b">fundo do mar</i></span>
+  </div>
+  <p>E para um ator aparecer ou desaparecer: <span class="bl apa">mostra-te</span> e <span class="bl apa">esconde-te</span>. Um ator também pode reagir à mudança de cena:</p>
+  <div class="script">
+    <span class="bl ev chapeu">Quando o cenário mudar para <i class="menu-b">fundo do mar</i></span>
+    <span class="bl apa">mostra-te</span>
+    <span class="bl apa">diz <i>Bem-vindo ao meu mundo!</i> durante <i>2</i> s</span>
+  </div>
+
+  <h3>🔊 Pôr som</h3>
+  <ol class="passos">
+    <li><p>Clica no separador <b>Sons</b> (em cima, ao lado de Trajes) e, em baixo, no botão <span class="btn-scr">Escolher um Som</span>.</p></li>
+    <li><p>Volta ao separador <b>Código</b> e usa <span class="bl som">toca o som <i class="menu-b">Meow</i> até terminar</span> em <span class="cat som">Som</span>.</p></li>
+  </ol>
+
+  <h3>❓ Fazer uma pergunta (para o quiz)</h3>
+  <div class="script">
+    <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+    <span class="bl sen">pergunta <i>Quanto é 7 × 8?</i> e espera pela resposta</span>
+    <div class="c">
+      <span class="bl ctl">se <span class="hex" style="background:var(--b-op)"><span class="bl sen" style="padding:0 0.4rem;box-shadow:none">a resposta</span> = <i>56</i></span> , então</span>
+      <div class="dentro"><span class="bl apa">diz <i>Certo! 🎉</i> durante <i>2</i> s</span></div>
+      <span class="meio">senão,</span>
+      <div class="dentro"><span class="bl apa">diz <i>Ups! Era 56.</i> durante <i>2</i> s</span></div>
+      <div class="fim"></div>
+    </div>
+  </div>
+  <p>O bloco <b>“=”</b> está em <span class="cat op">Operadores</span> e <b>“a resposta”</b> em <span class="cat sen">Sensores</span>. Para mais perguntas, copia este bloco “se” e muda a pergunta e a resposta.</p>
+
+  <div class="dica">
+    <strong>Testa muitas vezes!</strong>
+    Sempre que acrescentares uma coisa nova, clica na bandeira verde para ver se funciona. É mais fácil encontrar um bug logo do que no fim. 🐞
+  </div>
+
+  <section class="missao" data-aula="7">
+    <h2>🎯 Missão da Aula 7: lista de verificação</h2>
+    <p>O meu projeto…</p>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>começa com a bandeira verde.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>tem pelo menos 2 atores.</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>tem um cenário escolhido ou desenhado por mim.</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>tem diálogos.</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>usa o bloco repete.</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>tem som.</span></label></li>
+      <li><label><input type="checkbox" data-id="g"><span>está guardado com o meu nome.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula6.html">⬅ Aula 6</a>
+    <a class="botao" href="aula8.html">Aula 8: Terminar e apresentar ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 💜 para os alunos do 5.º ano · Programar com Scratch
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 5 · O labirinto — Scratch 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/robi.svg">
+</head>
+<body class="aula-5">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-icone"><img src="img/robi.svg" alt=""></span> Scratch 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="🧭">
+    <span class="numero">AULA 5 DE 8</span>
+    <h1>O labirinto</h1>
+    <p>O Robi está preso num labirinto! Vais programá-lo para andar com as setas e usar uma <b>condição</b> para ele não atravessar as paredes.</p>
+    <div class="tempo"><span>⏱️ 50 minutos</span><span>🟠 Nível: desafiante</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais aprender a…</h2>
+    <ul>
+      <li>Mexer um ator com as <b>setas do teclado</b>.</li>
+      <li>Usar o bloco <b>se… então</b> para tomar decisões.</li>
+      <li>Usar o bloco <b>repete para sempre</b>.</li>
+      <li>Resolver um problema com um algoritmo.</li>
+    </ul>
+  </div>
+
+  <h2>🗺️ A missão</h2>
+  <p>Descarrega o projeto do labirinto e abre-o no Scratch (vê como na <a href="aula4.html">Aula 4</a>). O Robi tem de chegar ao <b>quadrado verde</b> 🟩 sem tocar nas paredes <b>pretas</b> ⬛.</p>
+  <div class="descarregar">
+    <a class="ficheiro" href="Projetos_Scratch/Aula5_Labirinto/Aula5_labirinto_INICIO.sb3"><span class="ic">🧭</span><span><b>O labirinto do Robi</b><small>Projeto Scratch para começar</small></span></a>
+    <a class="ficheiro" href="Fichas/Aula5_Labirinto.pdf"><span class="ic">📄</span><span><b>Ficha 5: O labirinto</b><small>PDF para imprimir</small></span></a>
+  </div>
+
+  <h2>⌨️ Passo 1: mexer com as setas</h2>
+  <p>Cada seta precisa do seu próprio programa. No Scratch, o <b>x</b> é a posição na horizontal (esquerda ↔ direita) e o <b>y</b> é a posição na vertical (baixo ↕ cima).</p>
+  <ol class="passos">
+    <li>
+      <p>Em <span class="cat ev">Eventos</span>, arrasta <span class="bl ev">Quando alguém pressionar a tecla <i class="menu-b">espaço</i></span>. Clica em <b>espaço ▾</b> e escolhe <b>seta para a direita</b>.</p>
+    </li>
+    <li>
+      <p>Em <span class="cat mov">Movimento</span>, encaixa por baixo <span class="bl mov">adiciona <i>10</i> ao teu x</span> e muda o 10 para <b>5</b>.</p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém pressionar a tecla <i class="menu-b">seta para a direita</i></span>
+        <span class="bl mov">adiciona <i>5</i> ao teu x</span>
+      </div>
+    </li>
+    <li>
+      <p>Faz o mesmo para as outras 3 setas. Que número usas em cada uma?</p>
+      <table>
+        <tr><th>Seta</th><th>Bloco</th></tr>
+        <tr><td>⬅️ seta para a esquerda</td><td>adiciona <b>?</b> ao teu x</td></tr>
+        <tr><td>⬆️ seta para cima</td><td>adiciona <b>?</b> ao teu y</td></tr>
+        <tr><td>⬇️ seta para baixo</td><td>adiciona <b>?</b> ao teu y</td></tr>
+      </table>
+      <details class="pista"><summary>💡 Preciso de uma pista</summary><p>Para a esquerda e para baixo, o número é <b>negativo</b> (com um sinal de menos: <b>-5</b>).</p></details>
+    </li>
+    <li><p>Experimenta as setas. O Robi mexe-se? Mas… ele atravessa as paredes! 👻 Vamos resolver isso.</p></li>
+  </ol>
+
+  <h2>🧱 Passo 2: não atravessar as paredes</h2>
+  <p>Precisamos de uma <b>condição</b>: <b>SE</b> o Robi tocar na cor preta, <b>ENTÃO</b> volta ao início. E o Scratch tem de verificar isto <b>sempre</b>, a toda a hora.</p>
+  <ol class="passos">
+    <li><p>Começa com <span class="bl ev">Quando alguém clicar em <span class="bandeira"></span></span> e <span class="bl mov">vai para a posição x: <i>-170</i> y: <i>130</i></span>. É o início do labirinto.</p></li>
+    <li><p>Em <span class="cat ctl">Controlo</span>, encaixa <span class="bl ctl">repete para sempre</span>.</p></li>
+    <li><p>Dentro do “para sempre”, põe um <span class="bl ctl">se <span class="hex">&nbsp;&nbsp;&nbsp;</span> , então</span>.</p></li>
+    <li>
+      <p>Em <span class="cat sen">Sensores</span>, arrasta <span class="bl sen">estás a tocar na cor <i class="cor" style="background:#555"></i> ?</span> e encaixa-o no espaço em forma de hexágono do “se”.</p>
+      <div class="dica">
+        <strong>Como escolher a cor certa?</strong>
+        Clica no quadradinho de cor do bloco. Em baixo, clica no <b>conta-gotas</b> 💧 e depois clica numa parede preta do palco.
+      </div>
+    </li>
+    <li><p>Dentro do “se”, encaixa outra vez <span class="bl mov">vai para a posição x: <i>-170</i> y: <i>130</i></span>.</p></li>
+  </ol>
+
+  <h2>🏁 Passo 3: chegar à meta</h2>
+  <p>Junta um segundo “se” dentro do “para sempre”: <b>SE</b> tocar no verde, <b>ENTÃO</b> o Robi festeja e o jogo acaba. O programa completo fica assim:</p>
+  <div class="script">
+    <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+    <span class="bl mov">vai para a posição x: <i>-170</i> y: <i>130</i></span>
+    <div class="c">
+      <span class="bl ctl">repete para sempre</span>
+      <div class="dentro">
+        <div class="c">
+          <span class="bl ctl">se <span class="hex">estás a tocar na cor <i class="cor" style="background:#000"></i> ?</span> , então</span>
+          <div class="dentro"><span class="bl mov">vai para a posição x: <i>-170</i> y: <i>130</i></span></div>
+          <div class="fim"></div>
+        </div>
+        <div class="c">
+          <span class="bl ctl">se <span class="hex">estás a tocar na cor <i class="cor" style="background:#00cc44"></i> ?</span> , então</span>
+          <div class="dentro">
+            <span class="bl apa">diz <i>Consegui!</i> durante <i>2</i> s</span>
+            <span class="bl ctl">pára tudo</span>
+          </div>
+          <div class="fim"></div>
+        </div>
+      </div>
+      <div class="fim"></div>
+    </div>
+  </div>
+
+  <div class="regra">
+    <strong>Porquê “repete para sempre”?</strong>
+    Um “se” sozinho só verifica <b>uma vez</b>, logo no início. Dentro do “para sempre”, o Scratch verifica a toda a hora se o Robi está a tocar numa parede.
+  </div>
+
+  <h2>⭐ Desafios extra</h2>
+  <ul>
+    <li>Quando o Robi bate na parede, toca um som (<span class="cat som">Som</span>).</li>
+    <li>Desenha um labirinto novo: clica no <b>Palco</b>, depois no separador <b>Cenários</b>, e pinta paredes pretas e uma meta verde.</li>
+    <li>Conta quantas vezes o Robi bateu na parede: cria uma variável em <span class="cat var">Variáveis</span>.</li>
+  </ul>
+
+  <section class="missao" data-aula="5">
+    <h2>🎯 Missão da Aula 5</h2>
+    <p>Faz estas tarefas e vai marcando ✔ cada uma.</p>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>Abri o projeto do labirinto.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>O Robi mexe-se com as 4 setas.</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>Quando toca na parede, o Robi volta ao início.</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>Quando chega ao verde, o Robi diz “Consegui!”.</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>Um colega testou o meu labirinto.</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>⭐ Extra: fiz um dos desafios extra.</span></label></li>
+      <li><label><input type="checkbox" data-id="g"><span>Guardei o projeto com o meu nome.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <section class="quiz">
+    <h2>🧠 Desafio rápido</h2>
+    <div class="pergunta" data-explica="Para a esquerda, o x diminui: usamos um número negativo.">
+      <p>1. Para o ator andar para a <b>esquerda</b>, uso…</p>
+      <div class="opcoes">
+        <button>adiciona 5 ao teu x</button>
+        <button data-certa>adiciona -5 ao teu x</button>
+        <button>adiciona 5 ao teu y</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Só faz o que está dentro do “se” quando a condição é verdadeira.">
+      <p>2. Quando é que o Scratch faz os blocos que estão dentro de um “se… então”?</p>
+      <div class="opcoes">
+        <button>Sempre.</button>
+        <button>Nunca.</button>
+        <button data-certa>Só quando a condição é verdadeira.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Sem o “para sempre”, o Scratch só verificava a parede uma vez, no início.">
+      <p>3. Porque é que os “se” estão dentro de “repete para sempre”?</p>
+      <div class="opcoes">
+        <button data-certa>Para o Scratch verificar a toda a hora.</button>
+        <button>Para o Robi andar mais depressa.</button>
+        <button>Para o labirinto mudar de cor.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula4.html">⬅ Aula 4</a>
+    <a class="botao" href="aula6.html">Aula 6: Planear ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 💜 para os alunos do 5.º ano · Programar com Scratch
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

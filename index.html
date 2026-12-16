@@ -1,92 +1,140 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TIC 5.º ano – Criar e Inovar</title>
-<style>
-  :root { --azul:#4C97FF; --amarelo:#FFBF00; --laranja:#FFAB19; --verde:#0FBD8C; --roxo:#9966FF; --tinta:#1f2937; --suave:#6b7280; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--tinta); background:#f7f8fc; line-height:1.5; }
-  header { background: linear-gradient(135deg, var(--azul), var(--roxo)); color:#fff; padding:48px 20px 56px; text-align:center; }
-  header h1 { margin:0 0 8px; font-size:clamp(1.8rem, 4vw, 2.6rem); }
-  header p { margin:0 auto; max-width:640px; opacity:.92; }
-  main { max-width:980px; margin:-32px auto 40px; padding:0 16px; }
-  .card { background:#fff; border-radius:14px; box-shadow:0 4px 18px rgba(30,40,90,.08); padding:22px 24px; margin-bottom:18px; }
-  h2 { margin:0 0 12px; font-size:1.25rem; }
-  .aulas { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
-  .aula { background:#fff; border-radius:12px; box-shadow:0 2px 10px rgba(30,40,90,.07); padding:16px 18px; border-top:6px solid var(--c, var(--azul)); }
-  .aula .n { font-size:.8rem; font-weight:700; color:var(--suave); text-transform:uppercase; letter-spacing:.05em; }
-  .aula h3 { margin:2px 0 6px; font-size:1.05rem; }
-  .aula p { margin:0 0 10px; font-size:.92rem; color:#374151; }
-  a.btn { display:inline-block; margin:3px 4px 3px 0; padding:6px 11px; border-radius:8px; font-size:.85rem; font-weight:600; text-decoration:none; color:#fff; background:var(--azul); }
-  a.btn.sb3 { background:var(--laranja); color:#3b2a00; }
-  a.btn:hover { filter:brightness(.92); }
-  ul { margin:6px 0 0; padding-left:20px; }
-  footer { text-align:center; color:var(--suave); font-size:.85rem; padding:0 16px 32px; }
-  code { background:#eef2ff; padding:1px 5px; border-radius:4px; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programar com Scratch — 5.º ano</title>
+  <meta name="description" content="Aulas passo a passo para aprender algoritmos e programação com Scratch. Para alunos do 5.º ano.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/robi.svg">
 </head>
 <body>
-<header>
-  <h1>TIC 5.º ano – Criar e Inovar</h1>
-  <p>Oito aulas de algoritmos e programação com Scratch, alinhadas com as Aprendizagens Essenciais de TIC do 5.º ano.</p>
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-icone"><img src="img/robi.svg" alt=""></span> Scratch 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html" class="ativo">🏠 Início</a>
+      <a href="index.html#aulas">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
 </header>
-<main>
-  <section class="card">
-    <h2>Como usar</h2>
-    <ul>
-      <li>As fichas estão em PDF, prontas a imprimir.</li>
-      <li>Os projetos Scratch (<code>.sb3</code>) abrem-se em <a href="https://scratch.mit.edu/projects/editor/">scratch.mit.edu</a> ou no Scratch offline: <strong>Ficheiro → Carregar do teu computador</strong>.</li>
-    </ul>
+
+<main class="largo">
+
+  <section class="heroi">
+    <div>
+      <h1>Vamos aprender a <span>programar</span>! 🚀</h1>
+      <p>Neste site vais descobrir o que é um <strong>algoritmo</strong> e aprender, <strong>passo a passo</strong>, a programar no <strong>Scratch</strong>. No fim, vais criar a tua própria <strong>história, cartão ou jogo</strong> e mostrá-lo à turma!</p>
+      <p>O teu companheiro nestas aulas é o <strong>Robi</strong>, um robô que faz tudo o que lhe mandares… mas só <em>exatamente</em> o que lhe mandares! 🤖</p>
+      <p><a class="botao" href="aula1.html">Começar na Aula 1 ➜</a></p>
+    </div>
+    <div class="heroi-arte" aria-hidden="true">
+      <div class="heroi-palco">
+        <div class="balao">Olá! Vamos programar?</div>
+        <img src="img/robi.svg" alt="">
+      </div>
+    </div>
   </section>
 
-  <div class="aulas">
-    <article class="aula" style="--c:var(--amarelo)">
-      <div class="n">Aula 1</div><h3>O que é um algoritmo?</h3>
-      <p>Atividades sem computador: "Programa o professor" e o desenho às cegas a pares, com cartões e grelhas para imprimir.</p>
-      <a class="btn" href="Fichas/Aula1_Algoritmos.pdf">Ficha 1</a>
-    </article>
-    <article class="aula" style="--c:var(--azul)">
-      <div class="n">Aula 2</div><h3>Conhecer o Scratch</h3>
-      <p>A janela do Scratch, as cores dos blocos, o primeiro programa e a ficha de caracterização da ferramenta.</p>
-      <a class="btn" href="Fichas/Aula2_Conhecer_Scratch.pdf">Ficha 2</a>
-    </article>
-    <article class="aula" style="--c:var(--verde)">
-      <div class="n">Aula 3</div><h3>Repetir</h3>
-      <p>Desenhar quadrados, triângulos e uma flor com a caneta e o bloco "repete".</p>
-      <a class="btn" href="Fichas/Aula3_Repetir.pdf">Ficha 3</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula3_Repetir/Aula3_exemplo_quadrado_triangulo.sb3">Quadrado e triângulo</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula3_Repetir/Aula3_exemplo_flor.sb3">Flor</a>
-    </article>
-    <article class="aula" style="--c:#e03131">
-      <div class="n">Aula 4</div><h3>Prever e corrigir</h3>
-      <p>Prever o resultado de programas e encontrar o erro em 5 projetos.</p>
-      <a class="btn" href="Fichas/Aula4_Prever_e_Corrigir.pdf">Ficha 4</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug1_quadrado.sb3">Bug 1</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug2_triangulo.sb3">Bug 2</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug3_setas.sb3">Bug 3</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug4_conversa.sb3">Bug 4</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug5_danca.sb3">Bug 5</a>
-    </article>
-    <article class="aula" style="--c:var(--laranja)">
-      <div class="n">Aula 5</div><h3>O labirinto</h3>
-      <p>Mover o Robi com as setas e usar "se… então" para não tocar nas paredes.</p>
-      <a class="btn" href="Fichas/Aula5_Labirinto.pdf">Ficha 5</a>
-      <a class="btn sb3" href="Projetos_Scratch/Aula5_Labirinto/Aula5_labirinto_INICIO.sb3">Projeto inicial</a>
-    </article>
-    <article class="aula" style="--c:var(--roxo)">
-      <div class="n">Aula 6</div><h3>Planear o projeto</h3>
-      <p>Brainstorming num mural Padlet, guião e storyboard do projeto final.</p>
-      <a class="btn" href="Fichas/Aula6_Planear_Projeto.pdf">Ficha 6</a>
-    </article>
-    <article class="aula" style="--c:#0b7285">
-      <div class="n">Aulas 7 e 8</div><h3>Criar, apresentar e avaliar</h3>
-      <p>Projeto final no Scratch, apresentação, autoavaliação e grelha de avaliação.</p>
-      <a class="btn" href="Fichas/Aula7_8_Projeto_e_Avaliacao.pdf">Ficha 7–8</a>
-    </article>
+  <div class="caixa">
+    <h2 style="margin-top:0">🗺️ Como funciona?</h2>
+    <div class="etapas">
+      <div class="etapa">
+        <div class="grande">🧩</div>
+        <h3>Aulas 1 a 5</h3>
+        <p>Aprendes o que é um algoritmo e programas o Robi: desenhar, corrigir erros e fugir de um labirinto.</p>
+      </div>
+      <div class="etapa">
+        <div class="grande">✅</div>
+        <h3>Missões e desafios</h3>
+        <p>No fim de cada aula há uma <b>missão</b> para fazeres e um <b>desafio</b> para testares o que sabes.</p>
+      </div>
+      <div class="etapa">
+        <div class="grande">🏆</div>
+        <h3>Aulas 6, 7 e 8</h3>
+        <p>Planeias e crias o teu próprio projeto no Scratch e apresentas à turma!</p>
+      </div>
+    </div>
   </div>
+
+  <h2 id="aulas">📚 As aulas</h2>
+  <p>Clica numa aula para a abrires. Os teus progressos ficam guardados neste computador.</p>
+
+  <div class="grelha-aulas">
+    <a class="cartao-aula aula-1" href="aula1.html" data-aula="1">
+      <span class="emoji">🧠</span>
+      <span class="num">AULA 1</span>
+      <h3>O que é um algoritmo?</h3>
+      <p>Dar instruções claras e por ordem. Sem computador!</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-2" href="aula2.html" data-aula="2">
+      <span class="emoji">👋</span>
+      <span class="num">AULA 2</span>
+      <h3>Olá, Scratch!</h3>
+      <p>Conhecer o ecrã do Scratch e fazer o primeiro programa.</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-3" href="aula3.html" data-aula="3">
+      <span class="emoji">🔁</span>
+      <span class="num">AULA 3</span>
+      <h3>Repetir</h3>
+      <p>Desenhar quadrados, triângulos e uma flor com o bloco “repete”.</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-4" href="aula4.html" data-aula="4">
+      <span class="emoji">🐞</span>
+      <span class="num">AULA 4</span>
+      <h3>À caça dos bugs!</h3>
+      <p>Prever o que um programa faz e corrigir os erros.</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-5" href="aula5.html" data-aula="5">
+      <span class="emoji">🧭</span>
+      <span class="num">AULA 5</span>
+      <h3>O labirinto</h3>
+      <p>Usar “se… então” para o Robi não bater nas paredes.</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-6 projeto" href="aula6.html" data-aula="6">
+      <span class="emoji">💡</span>
+      <span class="num">AULA 6 · PROJETO</span>
+      <h3>Planear</h3>
+      <p>Escolher a ideia e fazer o guião do teu projeto.</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-7 projeto" href="aula7.html" data-aula="7">
+      <span class="emoji">🛠️</span>
+      <span class="num">AULA 7 · PROJETO</span>
+      <h3>Criar</h3>
+      <p>Mãos à obra: atores, cenários, diálogos e sons.</p>
+      <span class="estado"></span>
+    </a>
+    <a class="cartao-aula aula-8 projeto" href="aula8.html" data-aula="8">
+      <span class="emoji">🌟</span>
+      <span class="num">AULA 8 · PROJETO</span>
+      <h3>Terminar e apresentar</h3>
+      <p>Testar, guardar, apresentar à turma e avaliar.</p>
+      <span class="estado"></span>
+    </a>
+  </div>
+
+  <div class="dica">
+    <strong>Ficaste preso?</strong>
+    Vai à página <a href="ajuda.html">🆘 Socorro!</a>. Lá estão as soluções para os problemas mais comuns (por exemplo: “o meu ator desapareceu!”).
+  </div>
+
 </main>
-<footer>Materiais de TIC – 5.º ano · Domínio Criar e Inovar</footer>
+
+<footer>
+  Feito com 💜 para os alunos do 5.º ano · Programar com Scratch
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>

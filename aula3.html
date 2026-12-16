@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 3 · Repetir — Scratch 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/robi.svg">
+</head>
+<body class="aula-3">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-icone"><img src="img/robi.svg" alt=""></span> Scratch 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="🔁">
+    <span class="numero">AULA 3 DE 8</span>
+    <h1>Repetir</h1>
+    <p>Hoje o teu ator vai desenhar! Vais usar a caneta do Scratch e descobrir o bloco mais preguiçoso (e útil) de todos: o <b>repete</b>.</p>
+    <div class="tempo"><span>⏱️ 50 minutos</span><span>🟡 Nível: médio</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais aprender a…</h2>
+    <ul>
+      <li>Adicionar a extensão <b>Caneta</b> ao Scratch.</li>
+      <li>Desenhar um quadrado e um triângulo.</li>
+      <li>Usar o bloco <b>repete</b> para o programa ficar mais curto.</li>
+      <li>Descobrir a regra entre o número de lados e o ângulo.</li>
+    </ul>
+  </div>
+
+  <h2>🖊️ Passo a passo: pôr a caneta no Scratch</h2>
+  <ol class="passos">
+    <li><p>Abre o Scratch (como na <a href="aula2.html">Aula 2</a>).</p></li>
+    <li><p>No canto de baixo, à esquerda, clica no botão azul <span class="btn-scr">Adicionar Extensão</span> (tem um sinal <b>+</b>).</p></li>
+    <li><p>Escolhe a <b>Caneta</b> 🖊️. Aparece uma categoria nova, verde: <span class="cat pen">Caneta</span>.</p></li>
+  </ol>
+
+  <h2>🟥 Desenhar um quadrado (da maneira longa)</h2>
+  <p>Um quadrado tem <b>4 lados iguais</b>. Para o desenhar, o ator tem de andar e girar <b>4 vezes</b>:</p>
+  <div class="script">
+    <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+    <span class="bl pen">apaga tudo do palco</span>
+    <span class="bl pen">baixa a tua caneta</span>
+    <span class="bl mov">anda <i>100</i> passos</span>
+    <span class="bl mov">gira ↻ <i>90</i> °</span>
+    <span class="bl mov">anda <i>100</i> passos</span>
+    <span class="bl mov">gira ↻ <i>90</i> °</span>
+    <span class="bl mov">anda <i>100</i> passos</span>
+    <span class="bl mov">gira ↻ <i>90</i> °</span>
+    <span class="bl mov">anda <i>100</i> passos</span>
+    <span class="bl mov">gira ↻ <i>90</i> °</span>
+    <span class="bl pen">levanta a tua caneta</span>
+  </div>
+  <p>Funciona… mas é muito comprido! 😴 Vês os blocos que se repetem?</p>
+
+  <h2>🔁 Passo a passo: o quadrado com “repete”</h2>
+  <ol class="passos">
+    <li><p>Começa um programa novo com <span class="bl ev">Quando alguém clicar em <span class="bandeira"></span></span>, <span class="bl pen">apaga tudo do palco</span> e <span class="bl pen">baixa a tua caneta</span>.</p></li>
+    <li><p>Em <span class="cat ctl">Controlo</span>, arrasta o bloco <span class="bl ctl">repete <i>10</i> vezes</span> e encaixa-o por baixo. Muda o <b>10</b> para <b>4</b>.</p></li>
+    <li><p>Põe <b>dentro</b> da “boca” do repete os blocos <span class="bl mov">anda <i>100</i> passos</span> e <span class="bl mov">gira ↻ <i>90</i> °</span>.</p></li>
+    <li><p>Por baixo do repete (fora da boca), encaixa <span class="bl pen">levanta a tua caneta</span>.</p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+        <span class="bl pen">apaga tudo do palco</span>
+        <span class="bl pen">baixa a tua caneta</span>
+        <div class="c">
+          <span class="bl ctl">repete <i>4</i> vezes</span>
+          <div class="dentro">
+            <span class="bl mov">anda <i>100</i> passos</span>
+            <span class="bl mov">gira ↻ <i>90</i> °</span>
+          </div>
+          <div class="fim"></div>
+        </div>
+        <span class="bl pen">levanta a tua caneta</span>
+      </div>
+    </li>
+    <li><p>Clica na bandeira verde <span class="bandeira"></span>. O mesmo quadrado, com muito menos blocos! 🎉</p></li>
+  </ol>
+
+  <div class="regra">
+    <strong>Para que serve o “repete”?</strong>
+    Em vez de escreveres os mesmos blocos muitas vezes, pões esses blocos <b>dentro</b> do repete e dizes <b>quantas vezes</b>. O programa fica mais curto e mais fácil de corrigir.
+  </div>
+
+  <div class="dica">
+    <strong>O desenho ficou fora do palco?</strong>
+    Antes de baixar a caneta, junta <span class="bl mov">vai para a posição x: <i>0</i> y: <i>0</i></span> e <span class="bl mov">altera a tua direcção para <i>90</i> °</span>. Assim o ator começa sempre no meio, virado para a direita.
+  </div>
+
+  <h2>🔺 Desafio: o triângulo</h2>
+  <p>Muda o programa para desenhar um <b>triângulo</b> com 3 lados iguais. Quantas vezes repetes? Quantos graus gira o ator?</p>
+  <details class="pista">
+    <summary>💡 Preciso de uma pista</summary>
+    <p>No fim do desenho, o ator tem de dar <b>uma volta completa</b>: 360°. Se a volta é dividida por 3 lados, quanto é <b>360 ÷ 3</b>?</p>
+  </details>
+
+  <h2>🔍 Desafio: descobre a regra</h2>
+  <table>
+    <tr><th>Figura</th><th>N.º de lados</th><th>Repete … vezes</th><th>Gira … graus</th></tr>
+    <tr><td>Quadrado</td><td>4</td><td>?</td><td>?</td></tr>
+    <tr><td>Triângulo</td><td>3</td><td>?</td><td>?</td></tr>
+    <tr><td>Pentágono</td><td>5</td><td>?</td><td>?</td></tr>
+    <tr><td>Hexágono</td><td>6</td><td>?</td><td>?</td></tr>
+  </table>
+  <p>Experimenta no Scratch e escreve as respostas na ficha. Que regra descobriste? 🤔</p>
+
+  <h2>🌸 Desafio extra: a flor</h2>
+  <p>E se pusermos um <b>repete dentro de outro repete</b>? Experimenta este programa:</p>
+  <div class="script">
+    <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+    <span class="bl pen">apaga tudo do palco</span>
+    <span class="bl pen">baixa a tua caneta</span>
+    <div class="c">
+      <span class="bl ctl">repete <i>8</i> vezes</span>
+      <div class="dentro">
+        <div class="c">
+          <span class="bl ctl">repete <i>4</i> vezes</span>
+          <div class="dentro">
+            <span class="bl mov">anda <i>70</i> passos</span>
+            <span class="bl mov">gira ↻ <i>90</i> °</span>
+          </div>
+          <div class="fim"></div>
+        </div>
+        <span class="bl mov">gira ↻ <i>45</i> °</span>
+      </div>
+      <div class="fim"></div>
+    </div>
+    <span class="bl pen">levanta a tua caneta</span>
+  </div>
+  <p>Muda as cores com <span class="bl pen">altera a cor da tua caneta para <i class="cor" style="background:#e03131"></i></span> e inventa a tua própria flor! 🌺</p>
+
+  <h2>📄 Ficha e exemplos</h2>
+  <div class="descarregar">
+    <a class="ficheiro" href="Fichas/Aula3_Repetir.pdf"><span class="ic">📄</span><span><b>Ficha 3: Repetir</b><small>PDF para imprimir</small></span></a>
+    <a class="ficheiro" href="Projetos_Scratch/Aula3_Repetir/Aula3_exemplo_quadrado_triangulo.sb3"><span class="ic">🟥</span><span><b>Exemplo: quadrado e triângulo</b><small>Projeto Scratch</small></span></a>
+    <a class="ficheiro" href="Projetos_Scratch/Aula3_Repetir/Aula3_exemplo_flor.sb3"><span class="ic">🌸</span><span><b>Exemplo: a flor</b><small>Projeto Scratch</small></span></a>
+  </div>
+  <p style="font-size:1rem;color:var(--texto-suave)">Para abrir um projeto: no Scratch, clica no ícone de folha 📄 e depois em <span class="btn-scr">Load from your computer</span> (esta opção aparece em inglês).</p>
+
+  <section class="missao" data-aula="3">
+    <h2>🎯 Missão da Aula 3</h2>
+    <p>Faz estas tarefas e vai marcando ✔ cada uma.</p>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>Adicionei a extensão Caneta.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>Desenhei um quadrado com o bloco repete.</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>Desenhei um triângulo.</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>Completei a tabela e descobri a regra.</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>⭐ Extra: desenhei a flor com outras cores.</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>Guardei o projeto com o meu nome.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <section class="quiz">
+    <h2>🧠 Desafio rápido</h2>
+    <div class="pergunta" data-explica="Um quadrado tem 4 lados, por isso repete 4 vezes.">
+      <p>1. Para desenhar um quadrado, quantas vezes repito “anda e gira”?</p>
+      <div class="opcoes">
+        <button>3 vezes</button>
+        <button data-certa>4 vezes</button>
+        <button>90 vezes</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="360 ÷ 3 = 120. O ator gira 120° em cada canto do triângulo.">
+      <p>2. Num triângulo com 3 lados iguais, quantos graus gira o ator?</p>
+      <div class="opcoes">
+        <button>60°</button>
+        <button>90°</button>
+        <button data-certa>120°</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Com a caneta levantada, o ator anda mas não deixa rasto.">
+      <p>3. O ator andou, mas não desenhou nada. O que falta?</p>
+      <div class="opcoes">
+        <button data-certa>O bloco “baixa a tua caneta”.</button>
+        <button>O bloco “repete”.</button>
+        <button>Mais passos.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Os blocos que estão dentro do repete são os que se repetem.">
+      <p>4. Que blocos são repetidos pelo “repete”?</p>
+      <div class="opcoes">
+        <button>Os que estão por cima dele.</button>
+        <button data-certa>Os que estão dentro dele.</button>
+        <button>Todos os blocos do programa.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula2.html">⬅ Aula 2</a>
+    <a class="botao" href="aula4.html">Aula 4: À caça dos bugs! ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 💜 para os alunos do 5.º ano · Programar com Scratch
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

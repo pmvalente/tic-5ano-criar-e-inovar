@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 4 · À caça dos bugs! — Scratch 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/robi.svg">
+</head>
+<body class="aula-4">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-icone"><img src="img/robi.svg" alt=""></span> Scratch 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="🐞">
+    <span class="numero">AULA 4 DE 8</span>
+    <h1>À caça dos bugs!</h1>
+    <p>Hoje és detetive 🕵️. Primeiro vais adivinhar o que os programas fazem, sem os experimentar. Depois vais encontrar e corrigir os erros escondidos em 5 projetos do Robi.</p>
+    <div class="tempo"><span>⏱️ 50 minutos</span><span>🟡 Nível: médio</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais aprender a…</h2>
+    <ul>
+      <li><b>Prever</b> o que um programa faz, só de olhar para os blocos.</li>
+      <li>Abrir um projeto do Scratch que está no computador.</li>
+      <li>Encontrar e corrigir <b>bugs</b> (erros).</li>
+    </ul>
+  </div>
+
+  <h2>🐞 O que é depurar?</h2>
+  <p>Um <b>bug</b> é um erro num programa. Até os melhores programadores do mundo fazem bugs! O importante é saber <b>encontrá-los</b> e <b>corrigi-los</b>. A isso chama-se <b>depurar</b>.</p>
+
+  <div class="etapas">
+    <div class="etapa"><div class="grande">🔮</div><h3>1. Prever</h3><p>Lê os blocos e pensa: o que vai acontecer?</p></div>
+    <div class="etapa"><div class="grande">▶️</div><h3>2. Experimentar</h3><p>Clica na bandeira verde e observa com atenção.</p></div>
+    <div class="etapa"><div class="grande">🔧</div><h3>3. Corrigir</h3><p>Encontra o bloco errado, muda-o e experimenta outra vez.</p></div>
+  </div>
+
+  <h2>🔮 Parte A: prevê sem usar o computador</h2>
+  <p>Lê cada programa com atenção e escolhe a resposta certa.</p>
+
+  <section class="quiz">
+    <h2>🔮 O que vai acontecer?</h2>
+    <div class="pergunta" data-explica="3 vezes 50 passos = 150 passos.">
+      <p>A. Quantos passos anda o ator ao todo?</p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+        <span class="bl mov">vai para a posição x: <i>0</i> y: <i>0</i></span>
+        <div class="c">
+          <span class="bl ctl">repete <i>3</i> vezes</span>
+          <div class="dentro"><span class="bl mov">anda <i>50</i> passos</span></div>
+          <div class="fim"></div>
+        </div>
+        <span class="bl apa">diz <i>Cheguei!</i></span>
+      </div>
+      <div class="opcoes">
+        <button>50 passos</button>
+        <button>53 passos</button>
+        <button data-certa>150 passos</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Repete 4 vezes: anda e gira 90°. É um quadrado!">
+      <p>B. Que figura vai ser desenhada?</p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+        <span class="bl pen">baixa a tua caneta</span>
+        <div class="c">
+          <span class="bl ctl">repete <i>4</i> vezes</span>
+          <div class="dentro">
+            <span class="bl mov">anda <i>80</i> passos</span>
+            <span class="bl mov">gira ↻ <i>90</i> °</span>
+          </div>
+          <div class="fim"></div>
+        </div>
+      </div>
+      <div class="opcoes">
+        <button>Um triângulo</button>
+        <button data-certa>Um quadrado</button>
+        <button>Uma linha reta</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Este programa só começa com a tecla espaço. A bandeira verde não faz nada!">
+      <p>C. O que acontece quando clicas na bandeira verde?</p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém pressionar a tecla <i class="menu-b">espaço</i></span>
+        <span class="bl apa">diz <i>Olá!</i> durante <i>2</i> s</span>
+      </div>
+      <div class="opcoes">
+        <button>O ator diz “Olá!”.</button>
+        <button data-certa>Não acontece nada.</button>
+        <button>O ator anda 2 passos.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <h2>📂 Passo a passo: abrir um projeto</h2>
+  <ol class="passos">
+    <li><p>Clica no nome do projeto, aqui em baixo, para o <b>descarregares</b>. Fica guardado na pasta <b>Transferências</b>.</p></li>
+    <li><p>No Scratch, clica no <b>ícone de folha</b> 📄 da barra roxa (o menu Ficheiro).</p></li>
+    <li><p>Clica em <span class="btn-scr">Load from your computer</span>. (Esta opção aparece em inglês. Quer dizer “Carregar do teu computador”.)</p></li>
+    <li><p>Escolhe o ficheiro na pasta <b>Transferências</b> e clica em <span class="btn-scr">Abrir</span>. Se o Scratch perguntar se queres substituir o projeto, diz que <b>sim</b>.</p></li>
+  </ol>
+
+  <h2>🕵️ Parte B: os 5 bugs do Robi</h2>
+  <p>Cada projeto tem <b>um</b> erro escondido. Lê o que o programa <b>devia</b> fazer, prevê, experimenta e corrige. Escreve as tuas descobertas na <b>Ficha 4</b>.</p>
+
+  <div class="caixa">
+    <h3 style="margin-top:0">🟥 Bug 1: o quadrado</h3>
+    <p><b>Devia:</b> desenhar um quadrado quando clicas na bandeira verde.</p>
+    <div class="descarregar"><a class="ficheiro" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug1_quadrado.sb3"><span class="ic">🐞</span><span><b>Bug1_quadrado</b><small>Projeto Scratch</small></span></a></div>
+    <details class="pista"><summary>💡 Preciso de uma pista</summary><p>Quantos lados tem um quadrado? E quantas vezes repete o programa?</p></details>
+  </div>
+
+  <div class="caixa">
+    <h3 style="margin-top:0">🔺 Bug 2: o triângulo</h3>
+    <p><b>Devia:</b> desenhar um triângulo com 3 lados iguais.</p>
+    <div class="descarregar"><a class="ficheiro" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug2_triangulo.sb3"><span class="ic">🐞</span><span><b>Bug2_triangulo</b><small>Projeto Scratch</small></span></a></div>
+    <details class="pista"><summary>💡 Preciso de uma pista</summary><p>Lembra-te da regra da <a href="aula3.html">Aula 3</a>: o ator gira 360 ÷ número de lados.</p></details>
+  </div>
+
+  <div class="caixa">
+    <h3 style="margin-top:0">⬅️➡️ Bug 3: as setas</h3>
+    <p><b>Devia:</b> o Robi anda para o lado da seta que carregas no teclado.</p>
+    <div class="descarregar"><a class="ficheiro" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug3_setas.sb3"><span class="ic">🐞</span><span><b>Bug3_setas</b><small>Projeto Scratch</small></span></a></div>
+    <details class="pista"><summary>💡 Preciso de uma pista</summary><p>Experimenta as 4 setas, uma de cada vez. Qual não funciona? Olha para o número no bloco “adiciona … ao teu x”: para a direita o número é <b>positivo</b>, para a esquerda é <b>negativo</b>.</p></details>
+  </div>
+
+  <div class="caixa">
+    <h3 style="margin-top:0">💬 Bug 4: a conversa</h3>
+    <p><b>Devia:</b> o Robi diz duas frases, uma de cada vez.</p>
+    <div class="descarregar"><a class="ficheiro" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug4_conversa.sb3"><span class="ic">🐞</span><span><b>Bug4_conversa</b><small>Projeto Scratch</small></span></a></div>
+    <details class="pista"><summary>💡 Preciso de uma pista</summary><p>Há dois blocos parecidos em <span class="cat apa">Aparência</span>: <span class="bl apa">diz <i>Olá!</i></span> e <span class="bl apa">diz <i>Olá!</i> durante <i>2</i> s</span>. Qual deles espera antes de passar ao bloco seguinte?</p></details>
+  </div>
+
+  <div class="caixa">
+    <h3 style="margin-top:0">💃 Bug 5: a dança</h3>
+    <p><b>Devia:</b> quando clicas na bandeira verde, o Robi dança (mexe os braços 10 vezes).</p>
+    <div class="descarregar"><a class="ficheiro" href="Projetos_Scratch/Aula4_Caca_ao_Bug/Bug5_danca.sb3"><span class="ic">🐞</span><span><b>Bug5_danca</b><small>Projeto Scratch</small></span></a></div>
+    <details class="pista"><summary>💡 Preciso de uma pista</summary><p>Como é que o programa sabe <b>quando</b> deve começar? Procura em <span class="cat ev">Eventos</span>.</p></details>
+  </div>
+
+  <div class="descarregar">
+    <a class="ficheiro" href="Fichas/Aula4_Prever_e_Corrigir.pdf"><span class="ic">📄</span><span><b>Ficha 4: Prever e corrigir</b><small>PDF para imprimir</small></span></a>
+  </div>
+
+  <section class="missao" data-aula="4">
+    <h2>🎯 Missão da Aula 4</h2>
+    <p>Faz estas tarefas e vai marcando ✔ cada uma.</p>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>Previ o que fazem os programas A, B e C.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>Corrigi o Bug 1 (o quadrado).</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>Corrigi o Bug 2 (o triângulo).</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>Corrigi o Bug 3 (as setas).</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>Corrigi o Bug 4 (a conversa).</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>Corrigi o Bug 5 (a dança).</span></label></li>
+      <li><label><input type="checkbox" data-id="g"><span>Escrevi as minhas descobertas na Ficha 4.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <section class="quiz">
+    <h2>🧠 Desafio rápido</h2>
+    <div class="pergunta" data-explica="Depurar é encontrar e corrigir os erros (bugs) de um programa.">
+      <p>1. O que quer dizer “depurar”?</p>
+      <div class="opcoes">
+        <button>Apagar o programa todo.</button>
+        <button data-certa>Encontrar e corrigir os erros de um programa.</button>
+        <button>Pôr o programa mais rápido.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Primeiro prevês, depois experimentas e só depois corriges.">
+      <p>2. Qual é a ordem certa para caçar bugs?</p>
+      <div class="opcoes">
+        <button data-certa>Prever, experimentar, corrigir.</button>
+        <button>Corrigir, prever, experimentar.</button>
+        <button>Experimentar, apagar, recomeçar.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Sem um bloco de Eventos no topo, o programa não sabe quando começar.">
+      <p>3. Cliquei na bandeira verde e nada aconteceu. O que é provável que falte?</p>
+      <div class="opcoes">
+        <button>Um bloco de Som.</button>
+        <button>Um bloco “repete”.</button>
+        <button data-certa>O bloco “Quando alguém clicar em 🏁”.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula3.html">⬅ Aula 3</a>
+    <a class="botao" href="aula5.html">Aula 5: O labirinto ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 💜 para os alunos do 5.º ano · Programar com Scratch
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

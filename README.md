@@ -1,25 +1,23 @@
-# TIC 5.º ano – Criar e Inovar
+# Programar com Scratch – 5.º ano
 
-Materiais para 8 aulas de algoritmos e programação com Scratch, alinhados com as Aprendizagens Essenciais de TIC do 5.º ano (domínio Criar e Inovar).
+Site com aulas passo a passo para alunos do 5.º ano aprenderem algoritmos e programação com Scratch (TIC, domínio Criar e Inovar).
 
-**Página com todos os materiais:** https://pmvalente.github.io/tic-5ano-criar-e-inovar/
+**Site:** https://pmvalente.github.io/tic-5ano-criar-e-inovar/
 
-## Conteúdo
+- **Aulas 1 a 5:** algoritmos (sem computador), conhecer o Scratch, repetir, caçar bugs e o labirinto (se… então).
+- **Aulas 6 a 8:** projeto final. Cada aluno planeia, cria e apresenta uma história, cartão ou quiz no Scratch.
 
-- `Fichas/`: fichas das aulas 1 a 8, em PDF.
-- `Projetos_Scratch/`: projetos `.sb3`
-  - `Aula3_Repetir/`: exemplos (quadrado, triângulo, flor)
-  - `Aula4_Caca_ao_Bug/`: 5 projetos com erros para os alunos corrigirem
-  - `Aula5_Labirinto/`: projeto inicial do labirinto
+Cada aula tem uma **Missão** (lista de tarefas guardada no browser) e, na maioria, um **Desafio** (perguntas de escolha múltipla). A página **Socorro!** tem soluções para os problemas mais comuns.
 
-| Aula | Tema |
+## Ficheiros
+
+| Ficheiro | Conteúdo |
 |---|---|
-| 1 | O que é um algoritmo? (sem computador) |
-| 2 | Conhecer o Scratch |
-| 3 | Repetir: desenhar figuras |
-| 4 | Prever e corrigir: caça aos bugs |
-| 5 | O labirinto: se… então |
-| 6 | Planear o projeto (Padlet, storyboard) |
-| 7–8 | Criar, apresentar e avaliar |
-
-Os projetos abrem-se no Scratch em **Ficheiro → Carregar do teu computador**.
+| `index.html` | Página inicial com o mapa das 8 aulas |
+| `aula1.html` … `aula8.html` | Uma página por aula |
+| `ajuda.html` | Socorro! (problemas comuns e truques) |
+| `css/estilo.css` | Aspeto do site |
+| `js/script.js` | Missões, desafios, fichas com gravação automática e progresso |
+| `img/robi.svg` | O Robi, a personagem das aulas |
+| `Fichas/` | Fichas das aulas 1 a 8, em PDF |
+| `Projetos_Scratch/` | Projetos `.sb3` (exemplos, bugs para corrigir e labirinto) |

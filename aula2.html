@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 2 · Olá, Scratch! — Scratch 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/robi.svg">
+</head>
+<body class="aula-2">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-icone"><img src="img/robi.svg" alt=""></span> Scratch 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="👋">
+    <span class="numero">AULA 2 DE 8</span>
+    <h1>Olá, Scratch!</h1>
+    <p>Hoje vais abrir o Scratch, conhecer cada parte do ecrã e fazer o teu primeiro programa.</p>
+    <div class="tempo"><span>⏱️ 50 minutos</span><span>🟢 Nível: fácil</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais aprender a…</h2>
+    <ul>
+      <li>Abrir o Scratch e pô-lo em português.</li>
+      <li>Conhecer as partes do ecrã do Scratch.</li>
+      <li>Encaixar blocos para fazer um programa.</li>
+      <li>Começar e parar um programa.</li>
+      <li>Guardar o teu projeto no computador.</li>
+    </ul>
+  </div>
+
+  <h2>🐱 O que é o Scratch?</h2>
+  <p>O <b>Scratch</b> é um programa para criar <b>histórias</b>, <b>jogos</b> e <b>animações</b>. Em vez de escrever código, encaixas <b>blocos coloridos</b>, como peças de um puzzle. 🧩</p>
+  <p>Cada conjunto de blocos encaixados é um <b>programa</b>, ou seja, um <b>algoritmo</b> que o computador percebe!</p>
+
+  <div class="sabias">
+    <strong>Sabias que…</strong>
+    O Scratch foi criado no <b>MIT</b>, uma universidade dos Estados Unidos. É <b>gratuito</b> e é usado por milhões de crianças em todo o mundo!
+  </div>
+
+  <h2>🔑 Passo a passo: abrir o Scratch</h2>
+  <ol class="passos">
+    <li>
+      <p>Abre o <b>browser</b> (por exemplo o <b>Edge</b> 🌐 ou o <b>Chrome</b>).</p>
+    </li>
+    <li>
+      <p>Na barra de endereços, escreve <span class="tecla">scratch.mit.edu</span> e carrega na tecla <span class="tecla">Enter ↵</span>.</p>
+    </li>
+    <li>
+      <p>Lá em cima, clica em <span class="btn-scr">Criar</span>. O editor do Scratch vai abrir! 🎉</p>
+      <div class="dica">
+        <strong>O teu computador tem o Scratch instalado?</strong>
+        Se o professor disser, podes abrir a aplicação <b>Scratch</b> diretamente, sem usar a internet.
+      </div>
+    </li>
+    <li>
+      <p>Se o Scratch estiver em inglês, clica na <b>engrenagem</b> ⚙️ da barra roxa, depois em <span class="btn-scr">Language</span> e escolhe <span class="btn-scr">Português</span>.</p>
+      <div class="atencao">
+        <strong>Escolhe “Português”, não “Português Brasileiro”!</strong>
+        Assim os blocos aparecem com as mesmas palavras que estão neste site.
+      </div>
+    </li>
+  </ol>
+
+  <h2>🖥️ Conhecer o ecrã do Scratch</h2>
+  <p>Este é um desenho simplificado do Scratch. Olha para os <b>números vermelhos</b> e lê a explicação de cada um por baixo.</p>
+
+  <div class="scr" aria-label="Desenho do ecrã do Scratch com 6 zonas numeradas">
+    <div class="scr-topo">
+      <span class="marca">SCRATCH</span><span>⚙️</span><span>📄</span><span>✏️</span>
+      <span class="etiqueta" style="left:13rem;top:0.15rem">1</span>
+    </div>
+    <div class="scr-corpo">
+      <div class="scr-categorias">
+        <span style="--c:var(--b-mov)">Movim.</span>
+        <span style="--c:var(--b-apa)">Aparên.</span>
+        <span style="--c:var(--b-som)">Som</span>
+        <span style="--c:var(--b-ev)">Eventos</span>
+        <span style="--c:var(--b-ctl)">Controlo</span>
+        <span style="--c:var(--b-sen)">Sensores</span>
+        <span class="etiqueta" style="left:1.1rem;bottom:0.4rem">2</span>
+      </div>
+      <div class="scr-blocos">
+        <b style="font-size:0.75rem">Movimento</b>
+        <span class="bl mov">anda <i>10</i> passos</span>
+        <span class="bl mov">gira ↻ <i>15</i> °</span>
+        <span class="bl mov">gira ↺ <i>15</i> °</span>
+        <span class="bl mov">vai para a posição x: <i>0</i> y: <i>0</i></span>
+        <span class="etiqueta" style="right:0.4rem;bottom:0.4rem">3</span>
+      </div>
+      <div class="scr-codigo">
+        <div class="script sem-fundo">
+          <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+          <span class="bl mov">anda <i>10</i> passos</span>
+        </div>
+        <span class="etiqueta" style="right:0.4rem;bottom:0.4rem">4</span>
+      </div>
+      <div class="scr-direita">
+        <div class="scr-palco-barra"><span class="bandeira"></span><span class="stop"></span></div>
+        <div class="scr-palco"><img src="img/robi.svg" alt=""></div>
+        <span class="etiqueta" style="right:0.6rem;top:2.2rem">5</span>
+        <div class="scr-atores">
+          <div><img src="img/robi.svg" alt="">Robi</div>
+          <span class="etiqueta" style="right:0.6rem;bottom:0.6rem">6</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <ul class="legenda">
+    <li><b class="n">1</b><b>Barra de menus</b>: na <b>engrenagem</b> ⚙️ mudas a língua; no <b>ícone de folha</b> 📄 (o menu Ficheiro) guardas e abres projetos.</li>
+    <li><b class="n">2</b><b>Categorias</b>: os blocos estão arrumados por <b>cores</b>. Clica numa cor para veres os blocos dessa categoria.</li>
+    <li><b class="n">3</b><b>Blocos</b>: os blocos da categoria que escolheste. Daqui arrastas os blocos para o programa.</li>
+    <li><b class="n">4</b><b>Área de programação</b>: é aqui que <b>encaixas</b> os blocos e fazes o programa.</li>
+    <li><b class="n">5</b><b>Palco</b>: onde vês o resultado do programa. A <b>bandeira verde</b> <span class="bandeira"></span> começa o programa e o <b>sinal vermelho</b> 🛑 para-o.</li>
+    <li><b class="n">6</b><b>Atores</b>: as personagens e objetos do projeto. Cada ator tem os seus próprios blocos.</li>
+  </ul>
+
+  <h3>🎨 As categorias de blocos</h3>
+  <table>
+    <tr><th>Categoria</th><th>Para que serve</th></tr>
+    <tr><td><span class="cat mov">Movimento</span></td><td>Andar, girar, ir para um sítio.</td></tr>
+    <tr><td><span class="cat apa">Aparência</span></td><td>Falar (balões), mudar de traje, de tamanho, de cenário.</td></tr>
+    <tr><td><span class="cat som">Som</span></td><td>Tocar sons e música.</td></tr>
+    <tr><td><span class="cat ev">Eventos</span></td><td>Dizer <b>quando</b> o programa começa (bandeira, teclas, clique).</td></tr>
+    <tr><td><span class="cat ctl">Controlo</span></td><td>Esperar, repetir e tomar decisões (se… então).</td></tr>
+    <tr><td><span class="cat sen">Sensores</span></td><td>Perceber o que está a acontecer: tocar numa cor, perguntar.</td></tr>
+    <tr><td><span class="cat op">Operadores</span></td><td>Contas e comparações.</td></tr>
+    <tr><td><span class="cat var">Variáveis</span></td><td>Guardar valores, como os pontos de um jogo.</td></tr>
+  </table>
+
+  <h2>✨ Passo a passo: o teu primeiro programa</h2>
+  <ol class="passos">
+    <li>
+      <p>Clica em <span class="cat ev">Eventos</span> e arrasta o bloco <span class="bl ev">Quando alguém clicar em <span class="bandeira"></span></span> para a área de programação.</p>
+    </li>
+    <li>
+      <p>Clica em <span class="cat apa">Aparência</span> e arrasta o bloco <span class="bl apa">diz <i>Olá!</i> durante <i>2</i> s</span>. Encaixa-o <b>por baixo</b> do primeiro. Vais ouvir um “clique” quando encaixar. 🧲</p>
+    </li>
+    <li>
+      <p>Clica em <span class="cat mov">Movimento</span> e encaixa <span class="bl mov">anda <i>10</i> passos</span>. Clica no <b>10</b> e muda para <b>100</b>.</p>
+    </li>
+    <li>
+      <p>Encaixa outro <span class="bl apa">diz <i>Olá!</i> durante <i>2</i> s</span> e muda o texto para <b>Eu já sei programar!</b></p>
+      <p>O teu programa deve ficar assim:</p>
+      <div class="script">
+        <span class="bl ev chapeu">Quando alguém clicar em <span class="bandeira"></span></span>
+        <span class="bl apa">diz <i>Olá!</i> durante <i>2</i> s</span>
+        <span class="bl mov">anda <i>100</i> passos</span>
+        <span class="bl apa">diz <i>Eu já sei programar!</i> durante <i>2</i> s</span>
+      </div>
+    </li>
+    <li>
+      <p>Clica na <b>bandeira verde</b> <span class="bandeira"></span> por cima do palco. O teu ator fala, anda e volta a falar! 🎉</p>
+    </li>
+  </ol>
+
+  <div class="dica">
+    <strong>O ator fugiu para a ponta do palco?</strong>
+    Arrasta-o com o rato para o meio do palco e clica outra vez na bandeira verde.
+  </div>
+
+  <h2>💾 Passo a passo: guardar o projeto</h2>
+  <ol class="passos">
+    <li><p>Na barra roxa, clica no <b>ícone de folha</b> 📄 (o menu Ficheiro).</p></li>
+    <li><p>Clica em <span class="btn-scr">Descarregar para o seu computador</span>.</p></li>
+    <li><p>Dá o nome <b>Aula2 - O teu nome</b> e guarda na pasta que o professor indicar.</p></li>
+  </ol>
+
+  <div class="atencao">
+    <strong>O Scratch online não guarda sozinho!</strong>
+    Se não tiveres conta, tens de <b>descarregar</b> o projeto antes de fechar o browser. Senão, perdes o trabalho! 😱
+  </div>
+
+  <h2>📄 Ficha da aula</h2>
+  <p>Na ficha vais conhecer melhor o Scratch e preencher a sua <b>ficha de caracterização</b>.</p>
+  <div class="descarregar">
+    <a class="ficheiro" href="Fichas/Aula2_Conhecer_Scratch.pdf"><span class="ic">📄</span><span><b>Ficha 2: Conhecer o Scratch</b><small>PDF para imprimir</small></span></a>
+  </div>
+
+  <section class="missao" data-aula="2">
+    <h2>🎯 Missão da Aula 2</h2>
+    <p>Faz estas tarefas e vai marcando ✔ cada uma.</p>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>Abri o Scratch e pus em Português.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>Sei mostrar onde estão o palco, os atores e a área de programação.</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>Fiz o meu primeiro programa e cliquei na bandeira verde.</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>Mudei os números e o texto e experimentei outra vez.</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>⭐ Extra: acrescentei um som de <span class="cat som">Som</span> ao programa.</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>Guardei o projeto com o meu nome.</span></label></li>
+      <li><label><input type="checkbox" data-id="g"><span>Preenchi a ficha de caracterização do Scratch.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <section class="quiz">
+    <h2>🧠 Desafio rápido</h2>
+    <div class="pergunta" data-explica="A bandeira verde começa o programa; o sinal vermelho para-o.">
+      <p>1. Para começar o programa, clico…</p>
+      <div class="opcoes">
+        <button>no sinal vermelho.</button>
+        <button data-certa>na bandeira verde.</button>
+        <button>no nome do ator.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="O palco é onde vemos o resultado do programa.">
+      <p>2. Onde vejo o ator a mexer-se?</p>
+      <div class="opcoes">
+        <button data-certa>No palco.</button>
+        <button>Na área de programação.</button>
+        <button>Nas categorias.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Os blocos de falar e de mudar de traje estão na categoria Aparência (roxo).">
+      <p>3. Em que categoria está o bloco “diz Olá! durante 2 s”?</p>
+      <div class="opcoes">
+        <button>Movimento</button>
+        <button>Eventos</button>
+        <button data-certa>Aparência</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="O bloco amarelo de Eventos diz QUANDO o programa começa. Sem ele, a bandeira verde não faz nada.">
+      <p>4. Para que serve o bloco “Quando alguém clicar em 🏁”?</p>
+      <div class="opcoes">
+        <button>Para o ator andar.</button>
+        <button data-certa>Para dizer quando o programa começa.</button>
+        <button>Para guardar o projeto.</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula1.html">⬅ Aula 1</a>
+    <a class="botao" href="aula3.html">Aula 3: Repetir ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 💜 para os alunos do 5.º ano · Programar com Scratch
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

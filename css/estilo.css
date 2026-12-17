@@ -262,7 +262,7 @@ main.largo { max-width: 1100px; }
 }
 /* Ícones dos botões do Scratch (desenhos simplificados, não são os do Scratch).
    Uso: <span class="btn-scr ic ic-ator">Escolher um Actor</span> */
-.btn-scr.ic::before {
+.btn-scr.ic::before, .ic-so::before {
   content: "";
   display: inline-block;
   width: 1.15em;
@@ -279,6 +279,13 @@ main.largo { max-width: 1100px; }
 .ic-cenario::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='10' fill='%234C97FF'/%3E%3Crect x='5' y='6.5' width='12' height='9' rx='1.2' fill='%23fff'/%3E%3Cpath d='M5.8 14.6l3.2-3.6 2.3 2.2 1.8-1.6 3 3z' fill='%234C97FF'/%3E%3Ccircle cx='14' cy='9' r='1.1' fill='%234C97FF'/%3E%3C/svg%3E"); }
 .ic-som::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='10' fill='%234C97FF'/%3E%3Cpath d='M5.5 9h2.5l3.5-3v10l-3.5-3H5.5z' fill='%23fff'/%3E%3Cpath d='M13.5 8.5a3.5 3.5 0 0 1 0 5M15.5 6.8a6 6 0 0 1 0 8.4' stroke='%23fff' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); }
 .ic-pintar::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='10' fill='%234C97FF'/%3E%3Cpath d='M15.8 4.8l1.4 1.4-6.4 6.6-1.6-1.6z' fill='%23fff'/%3E%3Cpath d='M8.6 11.8c-1.6 0-2.6 1.1-2.6 2.6 0 1-.4 1.8-1.2 2.3 2.8.6 5.7-.4 5.7-3.1z' fill='%23fff'/%3E%3C/svg%3E"); }
+.ic-so::before { margin-right: 0; }
+/* .ic-so: ícone sozinho, sem caixa de botão. Uso: <span class="ic-so ic-parar" role="img" aria-label="sinal vermelho"></span> */
+.ic-editar::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M4 18l1-4.5L14.5 4l3.5 3.5L8.5 17z' fill='%23fff' stroke='%23855CD6' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M12.5 6l3.5 3.5' stroke='%23855CD6' stroke-width='1.6'/%3E%3Cpath d='M4 18l1-4.5 3.5 3.5z' fill='%23855CD6'/%3E%3C/svg%3E"); }
+.ic-mostrar::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M1.5 11S5 4.5 11 4.5 20.5 11 20.5 11 17 17.5 11 17.5 1.5 11 1.5 11z' fill='%23fff' stroke='%234C97FF' stroke-width='1.6'/%3E%3Ccircle cx='11' cy='11' r='3.3' fill='%234C97FF'/%3E%3Ccircle cx='11' cy='11' r='1.3' fill='%23fff'/%3E%3C/svg%3E"); }
+.ic-definicoes::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M9.6 1.5h2.8l.5 2.6 1.8.8 2.2-1.5 2 2-1.5 2.2.8 1.8 2.6.5v2.8l-2.6.5-.8 1.8 1.5 2.2-2 2-2.2-1.5-1.8.8-.5 2.6H9.6l-.5-2.6-1.8-.8-2.2 1.5-2-2 1.5-2.2-.8-1.8-2.6-.5V9.6l2.6-.5.8-1.8-1.5-2.2 2-2 2.2 1.5 1.8-.8z' fill='%23855CD6'/%3E%3Ccircle cx='11' cy='11' r='3.2' fill='%23fff'/%3E%3C/svg%3E"); }
+.ic-ficheiro::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M5 2h8l5 5v13H5z' fill='%23fff' stroke='%23855CD6' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M13 2v5h5' fill='none' stroke='%23855CD6' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.ic-parar::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7.3 2h7.4L20 7.3v7.4L14.7 20H7.3L2 14.7V7.3z' fill='%23EC5959' stroke='%23B84848' stroke-width='1'/%3E%3C/svg%3E"); }
 .tecla {
   display: inline-block;
   background: #f1f1f1;
